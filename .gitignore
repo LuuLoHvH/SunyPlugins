@@ -1,0 +1,21 @@
+# Maven
+target/
+*.class
+dependency-reduced-pom.xml
+
+# IDEs
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+.project
+.classpath
+.settings/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

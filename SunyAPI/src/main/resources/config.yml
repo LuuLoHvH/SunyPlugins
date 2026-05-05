@@ -1,0 +1,20 @@
+# ============================================================
+#  SunyAPI - Configuracao principal
+#  Esses valores sao lidos pela SunyAPI no enable e propagados
+#  para todos os plugins satelites do ecossistema SunyPlugins.
+# ============================================================
+
+# Nivel de debug usado por SunyAPI e plugins satelites.
+# Valores aceitos: OFF | BASIC | VERBOSE
+debug: BASIC
+
+# Idioma global do ecossistema.
+# Os plugins satelites carregam lang/<idioma>.yml automaticamente.
+# Disponiveis nesta versao: pt_BR, en_US
+idioma: pt_BR
+
+# Integracoes opcionais. Se desabilitadas, os hooks nao sao inicializados
+# mesmo que os plugins estejam instalados.
+integracoes:
+  vault: true
+  luckperms: true

@@ -1,0 +1,20 @@
+# ============================================================
+#  SunyAPI - Language: English (US)
+# ============================================================
+
+prefix: "&8[&bSunyAPI&8] &r"
+
+api:
+  habilitando: "{prefix}&7Enabling SunyAPI v{version}..."
+  habilitada:  "{prefix}&aSunyAPI ready."
+  desabilitando: "{prefix}&7Disabling..."
+
+versao:
+  detectada: "{prefix}&7Server version: &f{version} &8({raw})"
+  legacy_warn: "{prefix}&eRunning in legacy mode (&lt;1.13). Some features are disabled."
+
+integracoes:
+  vault_ok:    "{prefix}&aVault hooked. &7(Economy={economy}, Permissions={perms})"
+  vault_no:    "{prefix}&eVault not found or no active providers."
+  luckperms_ok: "{prefix}&aLuckPerms hooked."
+  luckperms_no: "{prefix}&eLuckPerms not found."

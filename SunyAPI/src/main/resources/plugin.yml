@@ -1,0 +1,11 @@
+name: SunyAPI
+version: '1.0.0'
+main: dev.suny.api.SunyAPI
+author: SunyPlugins
+description: Core API e biblioteca compartilhada do ecossistema SunyPlugins.
+website: https://github.com/LuuLoHvH/SunyPlugins
+api-version: '1.13'
+load: STARTUP
+softdepend:
+  - Vault
+  - LuckPerms
