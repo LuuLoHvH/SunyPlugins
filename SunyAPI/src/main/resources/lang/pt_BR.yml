@@ -1,0 +1,22 @@
+# ============================================================
+#  SunyAPI - Idioma: Portugues (Brasil)
+#  Chaves usadas pela propria SunyAPI. Plugins satelites devem
+#  ter seus proprios arquivos de lang.
+# ============================================================
+
+prefix: "&8[&bSunyAPI&8] &r"
+
+api:
+  habilitando: "{prefix}&7Habilitando SunyAPI v{version}..."
+  habilitada:  "{prefix}&aSunyAPI pronta."
+  desabilitando: "{prefix}&7Desabilitando..."
+
+versao:
+  detectada: "{prefix}&7Versao do servidor: &f{version} &8({raw})"
+  legacy_warn: "{prefix}&eRodando em modo legacy (&lt;1.13). Algumas features ficam desativadas."
+
+integracoes:
+  vault_ok:    "{prefix}&aVault integrado. &7(Economy={economy}, Permissions={perms})"
+  vault_no:    "{prefix}&eVault nao encontrado ou sem providers ativos."
+  luckperms_ok: "{prefix}&aLuckPerms integrado."
+  luckperms_no: "{prefix}&eLuckPerms nao encontrado."
