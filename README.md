@@ -121,13 +121,30 @@ integracoes:
 
 ---
 
+## Documentação
+
+| Arquivo | Conteúdo |
+|---------|----------|
+| [`docs/BUILD.md`](docs/BUILD.md) | Pré-requisitos, comandos `mvn`, instalação no servidor, troubleshooting |
+| [`docs/SATELLITES.md`](docs/SATELLITES.md) | Como criar novos plugins satélites (template, `pom.xml`, APIs disponíveis, roadmap) |
+| [`docs/CLAUDE_CODE.md`](docs/CLAUDE_CODE.md) | Prompts prontos e workflow para retomar o desenvolvimento via Claude Code no terminal |
+
 ## Próximos passos
 
-1. **Adicionar `plugin.yml` e `config.yml`** em `resources/` para a SunyAPI compilar como JAR funcional.
-2. **Implementar os plugins satélites** (SunyBoard, SunyTags, SunyClear, SunyEssentials), todos estendendo `PluginBase`.
-3. **Setup de build** (Maven ou Gradle) — atualmente não há `pom.xml`/`build.gradle`.
-4. **Arquivos de idioma** (`lang/pt_BR.yml`, `lang/en_US.yml`) para a SunyAPI e cada satélite.
-5. Testes em servidor **Mohist 1.20.1** + verificação de fallback em 1.8.
+1. ✅ ~~Adicionar `plugin.yml` e `config.yml` em `resources/`.~~
+2. ✅ ~~Setup de build (Maven multi-módulo).~~
+3. ✅ ~~Arquivos de idioma (`lang/pt_BR.yml`, `lang/en_US.yml`) para a SunyAPI.~~
+4. ⏳ Implementar os plugins satélites (SunyBoard, SunyTags, SunyClear, SunyEssentials).
+5. ⏳ Testes em servidor **Mohist 1.20.1** + verificação de fallback em 1.8.
+
+## Build rápido
+
+```bash
+mvn clean package
+# JAR em SunyAPI/target/SunyAPI-1.0.0.jar
+```
+
+Detalhes em [`docs/BUILD.md`](docs/BUILD.md).
 
 ---
 
